@@ -1,0 +1,5 @@
+{"type":"system","subtype":"local_command","content":"…","uuid":"sys-1","timestamp":"2026-04-14T01:00:00.000Z","sessionId":"sess-A","cwd":"/tmp/proj-A"}
+{"type":"user","message":"hi","uuid":"u-1","timestamp":"2026-04-14T01:00:01.000Z","sessionId":"sess-A","cwd":"/tmp/proj-A"}
+{"type":"assistant","uuid":"a-1","timestamp":"2026-04-14T01:00:02.000Z","sessionId":"sess-A","cwd":"/tmp/proj-A","gitBranch":"main","version":"2.1.86","message":{"id":"msg-x","type":"message","role":"assistant","model":"claude-opus-4-6","content":[],"stop_reason":"end_turn","usage":{"input_tokens":10,"cache_creation_input_tokens":5,"cache_read_input_tokens":0,"output_tokens":20}}}
+{"type":"assistant","uuid":"a-2","timestamp":"2026-04-14T01:00:03.000Z","sessionId":"sess-A","cwd":"/tmp/proj-A","message":{"id":"msg-y","role":"assistant","model":"claude-opus-4-6"}}
+{"type":"assistant","uuid":"a-3","timestamp":"2026-04-14T01:00:04.000Z","sessionId":"sess-A","cwd":"/tmp/proj-A","message":{"model":"claude-haiku-4-5-20251001","role":"assistant","usage":{"input_tokens":1,"output_tokens":1,"cache_creation_input_tokens":0,"cache_read_input_tokens":0}}}

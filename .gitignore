@@ -1,0 +1,4 @@
+/hmt
+/.claude/
+*.test
+.DS_Store

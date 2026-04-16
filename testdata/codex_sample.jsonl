@@ -1,0 +1,8 @@
+{"timestamp":"2026-04-14T01:00:00.000Z","type":"session_meta","payload":{"id":"019d-session-uuid","timestamp":"2026-04-14T01:00:00.000Z","cwd":"/tmp/codex-proj","originator":"codex_cli_rs","cli_version":"0.116.0"}}
+{"timestamp":"2026-04-14T01:00:01.000Z","type":"turn_context","payload":{"turn_id":"t-1","cwd":"/tmp/codex-proj","model":"gpt-5.4"}}
+{"timestamp":"2026-04-14T01:00:02.000Z","type":"response_item","payload":{"type":"message","role":"assistant","content":[]}}
+{"timestamp":"2026-04-14T01:00:03.000Z","type":"event_msg","payload":{"type":"token_count","info":null,"rate_limits":{"limit_id":"codex","primary":{"used_percent":12.5,"window_minutes":300,"resets_at":1774300000},"secondary":{"used_percent":3.0,"window_minutes":10080,"resets_at":1774900000},"plan_type":"plus"}}}
+{"timestamp":"2026-04-14T01:00:04.000Z","type":"event_msg","payload":{"type":"task_complete","turn_id":"t-1","last_agent_message":"done"}}
+{"timestamp":"2026-04-14T01:00:05.000Z","type":"event_msg","payload":{"type":"mystery_new_type","foo":"bar"}}
+{"timestamp":"2026-04-14T01:00:06.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":100}},"rate_limits":{"primary":{"used_percent":15.0,"window_minutes":300,"resets_at":1774300000},"secondary":{"used_percent":3.2,"window_minutes":10080,"resets_at":1774900000},"plan_type":"plus"}}}
+{"timestamp":"2026-04-14T01:00:07.000Z","type":"event_msg","payload":{"type":"task_complete","turn_id":"t-2"}}
